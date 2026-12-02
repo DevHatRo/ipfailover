@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.5](https://github.com/DevHatRo/ipfailover/compare/v0.8.4...v0.8.5) (2026-12-02)
+
+
+### Dependencies
+
+* **deps:** bump the gomod-minor-patch group with 4 updates ([#145](https://github.com/DevHatRo/ipfailover/issues/145)) ([af98e58](https://github.com/DevHatRo/ipfailover/commit/af98e581dfe61063d9fae32fd546c9d438453132))
+
 ## [0.8.4](https://github.com/DevHatRo/ipfailover/compare/v0.8.3...v0.8.4) (2026-11-25)
 
 
