@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.8](https://github.com/DevHatRo/ipfailover/compare/v0.8.7...v0.8.8) (2026-12-31)
+
+
+### Miscellaneous
+
+* remove dependabot ([58e9684](https://github.com/DevHatRo/ipfailover/commit/58e96840049b547b95612bf3b1145a62e341264f))
+
 ## [0.8.7](https://github.com/DevHatRo/ipfailover/compare/v0.8.6...v0.8.7) (2026-12-31)
 
 
