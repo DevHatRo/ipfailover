@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.7](https://github.com/DevHatRo/ipfailover/compare/v0.8.6...v0.8.7) (2026-12-31)
+
+
+### Dependencies
+
+* bump golang.org/x/net to v0.64.0 ([0439a1c](https://github.com/DevHatRo/ipfailover/commit/0439a1c01d0307e5e5957b30ef972ec92e01d233))
+
 ## [0.8.6](https://github.com/DevHatRo/ipfailover/compare/v0.8.5...v0.8.6) (2026-12-24)
 
 
